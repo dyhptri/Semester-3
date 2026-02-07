@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    margin: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.tabel-dosen {
+    width: 60%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tabel-dosen thead {
+    background-color: lightseagreen;
+    color: white;
+}
+
+.tabel-dosen th,
+.tabel-dosen td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.tabel-dosen tbody tr {
+    background-color: #f4f4f4;
+}
+
+.tabel-dosen tbody tr:nth-child(even) {
+    background-color: #eaeaea;
+}
+
+.tabel-dosen tbody tr:hover {
+    background-color: #d1f0e1;
+    transition: 0.3s;
+}

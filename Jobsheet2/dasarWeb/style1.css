@@ -1,0 +1,66 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-position: center;
+  background: url(img/download.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  line-height: 1.65;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+  color: #000;
+}
+
+a {
+ color: #1b1a1a;
+}
+
+.container-satu {
+  width: 800px;
+  margin: 50px auto;
+  background-color: rgba(178, 178, 242, 0.579);
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  gap: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(182, 152, 248, 0.714);
+}
+
+.sidebar-satu {
+  flex: 1;
+}
+.kolom-utama {
+  flex: 2;
+  text-align: left;
+}
+.sidebar-dua {
+  flex: 2;
+}
+
+.foto{
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    color: black;
+}

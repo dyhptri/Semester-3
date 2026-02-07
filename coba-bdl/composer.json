@@ -1,0 +1,11 @@
+{
+    "name": "project/mvc",
+    "description": "Simple MVC",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}
